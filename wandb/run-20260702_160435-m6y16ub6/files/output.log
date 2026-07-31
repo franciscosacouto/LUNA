@@ -1,0 +1,66 @@
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:881: Checkpoint directory /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00 exists and is not empty.
+┏━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name          ┃ Type                   ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ fusion_module │ MultiModalFusionModule │      0 │ eval  │     0 │
+│ 1 │ survival_head │ Sequential             │ 28.5 K │ train │     0 │
+└───┴───────────────┴────────────────────────┴────────┴───────┴───────┘
+Trainable params: 28.5 K
+Non-trainable params: 0
+Total params: 28.5 K
+Total estimated model params size (MB): 0
+Modules in train mode: 9
+Modules in eval mode: 1
+Total FLOPs: 0
+[VAL] C-Index: 0.5267 | AUC@5y: 0.4573 | IBS: 0.1563
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/loops/fit_loop.py:317: The number of training batches (6) is smaller than the logging interval Trainer(log_every_n_steps=10). Set a lower value for log_every_n_steps if you want to see logs for the training epoch.
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/loops/fit_loop.py:534: Found 1 module(s) in eval mode at the start of training. This may lead to unexpected behavior during training. If this is intentional, you can ignore this warning.
+[VAL] C-Index: 0.5016 | AUC@5y: 0.4301 | IBS: 0.1421
+[VAL] C-Index: 0.4825 | AUC@5y: 0.4341 | IBS: 0.1422
+[VAL] C-Index: 0.4871 | AUC@5y: 0.4553 | IBS: 0.1420
+[VAL] C-Index: 0.4766 | AUC@5y: 0.4585 | IBS: 0.1420
+[VAL] C-Index: 0.4875 | AUC@5y: 0.4699 | IBS: 0.1419
+[VAL] C-Index: 0.4952 | AUC@5y: 0.4846 | IBS: 0.1419
+[VAL] C-Index: 0.4970 | AUC@5y: 0.4789 | IBS: 0.1419
+[VAL] C-Index: 0.5039 | AUC@5y: 0.4951 | IBS: 0.1420
+[VAL] C-Index: 0.5157 | AUC@5y: 0.4943 | IBS: 0.1422
+[VAL] C-Index: 0.5229 | AUC@5y: 0.4837 | IBS: 0.1423
+[VAL] C-Index: 0.5297 | AUC@5y: 0.4959 | IBS: 0.1430
+[VAL] C-Index: 0.5520 | AUC@5y: 0.4894 | IBS: 0.1431
+[VAL] C-Index: 0.5465 | AUC@5y: 0.4650 | IBS: 0.1443
+[VAL] C-Index: 0.5502 | AUC@5y: 0.4634 | IBS: 0.1450
+[VAL] C-Index: 0.5520 | AUC@5y: 0.4585 | IBS: 0.1474
+[VAL] C-Index: 0.5429 | AUC@5y: 0.4528 | IBS: 0.1530
+[VAL] C-Index: 0.5429 | AUC@5y: 0.4577 | IBS: 0.1552
+[VAL] C-Index: 0.5433 | AUC@5y: 0.4520 | IBS: 0.1578
+[VAL] C-Index: 0.5411 | AUC@5y: 0.4585 | IBS: 0.1601
+[VAL] C-Index: 0.5506 | AUC@5y: 0.4707 | IBS: 0.1616
+[VAL] C-Index: 0.5397 | AUC@5y: 0.4748 | IBS: 0.1627
+Epoch 20/99 ━━━━━━━━━━━━━━━━━━ 6/6 0:00:02 • 0:00:00 2.09it/s v_num: 6ub6
+                                                              train_loss_step:
+                                                              0.496 val_loss:
+                                                              112516256.000
+                                                              val_cindex: 0.540
+                                                              val_auc: 0.475
+                                                              val_brier_score:
+                                                              0.163
+                                                              train_loss_epoch:
+                                                              0.476
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_luna_preclinical_tabular-epoch=05-val_loss=0.58.ckpt
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_luna_preclinical_tabular-epoch=05-val_loss=0.58.ckpt
+[TEST] C-Index: 0.5128 | AUC@5y: 0.4408 | IBS: 0.1446
+[SAVED] 66 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/test_weibull_parameters_fold_1.csv
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│         test_auc          │    0.44077959656715393    │
+│     test_brier_score      │    0.1445949375629425     │
+│        test_cindex        │    0.5127782225608826     │
+│         test_loss         │    0.5791378617286682     │
+└───────────────────────────┴───────────────────────────┘
+Testing ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3/3 0:00:00 • 0:00:00 11.59it/s
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_luna_preclinical_tabular-epoch=05-val_loss=0.58.ckpt
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_luna_preclinical_tabular-epoch=05-val_loss=0.58.ckpt
+[VAL] C-Index: 0.4952 | AUC@5y: 0.4846 | IBS: 0.1419
+[SAVED VAL] 89 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/val_weibull_parameters_fold_1.csv
+Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3/3 0:00:00 • 0:00:00 11.62it/s

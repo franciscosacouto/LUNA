@@ -1,0 +1,60 @@
+{
+  "os": "Linux-6.8.0-124-generic-x86_64-with-glibc2.39",
+  "python": "CPython 3.9.25",
+  "startedAt": "2026-07-02T15:05:56.453405Z",
+  "args": [
+    "--config-name",
+    "config_ws"
+  ],
+  "program": "/nas-ctm01/homes/fmferreira/LUNA/src/modules/script/full_deep_learning/simple.py",
+  "codePath": "src/modules/script/full_deep_learning/simple.py",
+  "codePathLocal": "src/modules/script/full_deep_learning/simple.py",
+  "email": "francisco.sa.couto42@gmail.com",
+  "root": ".",
+  "host": "02.ctm-deep-12",
+  "executable": "/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/bin/python",
+  "cpu_count": 26,
+  "cpu_count_logical": 26,
+  "disk": {
+    "/": {
+      "total": "936378007552",
+      "used": "20408086528"
+    }
+  },
+  "memory": {
+    "total": "320990576640"
+  },
+  "slurm": {
+    "cluster_name": "(null)",
+    "conf": "/etc/slurm/slurm.conf",
+    "cpus_on_node": "26",
+    "gtids": "0",
+    "job_account": "scholar",
+    "job_cpus_per_node": "26",
+    "job_end_time": "1783263858",
+    "job_gid": "1000000",
+    "job_id": "41733",
+    "job_name": "luna_tabular_survival",
+    "job_nodelist": "02.ctm-deep-12",
+    "job_num_nodes": "1",
+    "job_partition": "cpu_8cores",
+    "job_qos": "cpu_8cores",
+    "job_start_time": "1783004658",
+    "job_uid": "1000262",
+    "job_user": "fmferreira",
+    "jobid": "41733",
+    "localid": "0",
+    "nnodes": "1",
+    "nodeid": "0",
+    "nodelist": "02.ctm-deep-12",
+    "prio_process": "0",
+    "procid": "0",
+    "submit_dir": "/nas-ctm01/homes/fmferreira/LUNA",
+    "submit_host": "ctm-login-01.inesctec.pt",
+    "task_pid": "176885",
+    "tasks_per_node": "26",
+    "topology_addr": "02.ctm-deep-12",
+    "topology_addr_pattern": "node"
+  },
+  "writerId": "w43lviwke75lmlp84qbbyus619g1cuzc"
+}

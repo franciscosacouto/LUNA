@@ -1,0 +1,67 @@
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:881: Checkpoint directory /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00 exists and is not empty.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+┏━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name          ┃ Type                   ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ fusion_module │ MultiModalFusionModule │  361 M │ train │     0 │
+│ 1 │ survival_head │ Sequential             │  283 K │ train │     0 │
+└───┴───────────────┴────────────────────────┴────────┴───────┴───────┘
+Trainable params: 361 M
+Non-trainable params: 0
+Total params: 361 M
+Total estimated model params size (MB): 1.4 K
+Modules in train mode: 541
+Modules in eval mode: 0
+Total FLOPs: 0
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/torch/_dynamo/eval_frame.py:838: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.5 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/torch/utils/checkpoint.py:86: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+[VAL] C-Index: 0.4689 | AUC@5y: 0.4167 | IBS: 0.1694
+[VAL] C-Index: 0.5558 | AUC@5y: 0.5784 | IBS: 0.1418
+[VAL] C-Index: 0.6000 | AUC@5y: 0.6131 | IBS: 0.1357
+[VAL] C-Index: 0.6381 | AUC@5y: 0.6380 | IBS: 0.1295
+[VAL] C-Index: 0.6671 | AUC@5y: 0.7109 | IBS: 0.1482
+[VAL] C-Index: 0.6313 | AUC@5y: 0.6705 | IBS: 0.1841
+[VAL] C-Index: 0.6675 | AUC@5y: 0.7073 | IBS: 0.1353
+[VAL] C-Index: 0.6594 | AUC@5y: 0.7091 | IBS: 0.1513
+[VAL] C-Index: 0.6784 | AUC@5y: 0.7207 | IBS: 0.1495
+[VAL] C-Index: 0.6399 | AUC@5y: 0.6720 | IBS: 0.1631
+[VAL] C-Index: 0.6361 | AUC@5y: 0.6669 | IBS: 0.1732
+[VAL] C-Index: 0.6571 | AUC@5y: 0.6757 | IBS: 0.1591
+[VAL] C-Index: 0.6695 | AUC@5y: 0.6994 | IBS: 0.1721
+[VAL] C-Index: 0.6572 | AUC@5y: 0.6906 | IBS: 0.1581
+[VAL] C-Index: 0.6695 | AUC@5y: 0.7064 | IBS: 0.1537
+[VAL] C-Index: 0.6686 | AUC@5y: 0.7125 | IBS: 0.1562
+[VAL] C-Index: 0.6724 | AUC@5y: 0.7097 | IBS: 0.1506
+[VAL] C-Index: 0.6764 | AUC@5y: 0.7109 | IBS: 0.1636
+Epoch 16/99 ━━━━━━━━━━━━━━━━━ 23/23 0:01:11 • 0:00:00 0.32it/s v_num: wsdk
+                                                               train_loss_step:
+                                                               0.100 val_loss:
+                                                               2.874 val_cindex:
+                                                               0.676 val_auc:
+                                                               0.711
+                                                               val_brier_score:
+                                                               0.164
+                                                               train_loss_epoch:
+                                                               -0.048
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_ws_512_allyears-epoch=01-val_loss=0.54.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_ws_512_allyears-epoch=01-val_loss=0.54.ckpt
+[TEST] C-Index: 0.6507 | AUC@5y: 0.6706 | IBS: 0.1255
+[SAVED] 98 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/test_weibull_parameters_fold_1.csv
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│         test_auc          │    0.6705955266952515     │
+│     test_brier_score      │    0.12547533214092255    │
+│        test_cindex        │    0.6507120132446289     │
+│         test_loss         │    0.5292882323265076     │
+└───────────────────────────┴───────────────────────────┘
+Testing ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7/7 0:00:20 • 0:00:00 0.30it/s
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_ws_512_allyears-epoch=01-val_loss=0.54.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_ws_512_allyears-epoch=01-val_loss=0.54.ckpt
+[VAL] C-Index: 0.6000 | AUC@5y: 0.6131 | IBS: 0.1357
+[SAVED VAL] 136 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/val_weibull_parameters_fold_1.csv
+Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9/9 0:00:06 • 0:00:00 1.37it/s

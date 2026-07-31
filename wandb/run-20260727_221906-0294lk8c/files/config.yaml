@@ -1,0 +1,128 @@
+_wandb:
+    value:
+        cli_version: 0.25.1
+        e:
+            otg3ubih7qsibppw6gv8w15dmvx5y3sv:
+                args:
+                    - --config-name
+                    - config_img_ws
+                codePath: src/modules/script/full_deep_learning/simple.py
+                codePathLocal: src/modules/script/full_deep_learning/simple.py
+                cpu_count: 28
+                cpu_count_logical: 28
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "1664830308352"
+                        used: "30969937920"
+                email: francisco.sa.couto42@gmail.com
+                executable: /nas-ctm01/homes/fmferreira/.conda/envs/ctClip/bin/python
+                gpu: NVIDIA A100 80GB PCIe
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 6912
+                      memoryTotal: "85899345920"
+                      name: NVIDIA A100 80GB PCIe
+                      uuid: GPU-000abdef-91d2-7334-f43f-e024777a8c5c
+                host: 02.ctm-deep-07
+                memory:
+                    total: "236432744448"
+                os: Linux-6.8.0-124-generic-x86_64-with-glibc2.39
+                program: /nas-ctm01/homes/fmferreira/LUNA/src/modules/script/full_deep_learning/simple.py
+                python: CPython 3.9.25
+                root: .
+                slurm:
+                    cluster_name: (null)
+                    conf: /etc/slurm/slurm.conf
+                    cpus_on_node: "28"
+                    gtids: "0"
+                    job_account: scholar
+                    job_cpus_per_node: "28"
+                    job_end_time: "1785444563"
+                    job_gid: "1000000"
+                    job_id: "45327"
+                    job_name: luna_img_variants
+                    job_nodelist: 02.ctm-deep-07
+                    job_num_nodes: "1"
+                    job_partition: gpu_min80gb
+                    job_qos: gpu_min80gb
+                    job_start_time: "1785185363"
+                    job_uid: "1000262"
+                    job_user: fmferreira
+                    jobid: "45327"
+                    localid: "0"
+                    nnodes: "1"
+                    nodeid: "0"
+                    nodelist: 02.ctm-deep-07
+                    prio_process: "0"
+                    procid: "0"
+                    submit_dir: /nas-ctm01/homes/fmferreira/LUNA
+                    submit_host: ctm-login-03.inesctec.pt
+                    task_pid: "3495327"
+                    tasks_per_node: "28"
+                    topology_addr: 02.ctm-deep-07
+                    topology_addr_pattern: node
+                startedAt: "2026-07-27T21:19:06.213549Z"
+                writerId: otg3ubih7qsibppw6gv8w15dmvx5y3sv
+        m:
+            - "1": trainer/global_step
+              "6":
+                - 3
+              "7": []
+            - "2": '*'
+              "5": 1
+              "6":
+                - 1
+              "7": []
+        python_version: 3.9.25
+        t:
+            "1":
+                - 1
+                - 5
+                - 9
+                - 11
+                - 41
+                - 49
+                - 50
+                - 53
+                - 63
+                - 71
+                - 80
+                - 98
+                - 103
+                - 106
+            "2":
+                - 1
+                - 5
+                - 9
+                - 11
+                - 41
+                - 49
+                - 50
+                - 53
+                - 63
+                - 71
+                - 80
+                - 98
+                - 103
+                - 106
+            "3":
+                - 2
+                - 7
+                - 13
+                - 16
+                - 66
+            "4": 3.9.25
+            "5": 0.25.1
+            "6": 4.57.6
+            "12": 0.25.1
+            "13": linux-x86_64
+batch_size:
+    value: 16
+epochs:
+    value: 100
+learning_rate:
+    value: 0.0001
+model_type:
+    value: Modular_Weibull_Survival

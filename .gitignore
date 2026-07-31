@@ -1,0 +1,13 @@
+Data/
+build_2d_512_variants.py
+ct_image_augmenter.py
+*.png
+*.csv
+*.xlsx
+checkpoints/
+Configs/
+erors/
+output_file/
+results/
+SBatch/
+outputs/

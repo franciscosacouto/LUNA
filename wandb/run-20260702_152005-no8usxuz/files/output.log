@@ -1,0 +1,66 @@
+┏━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name          ┃ Type                   ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ fusion_module │ MultiModalFusionModule │      0 │ eval  │     0 │
+│ 1 │ survival_head │ Sequential             │ 28.5 K │ train │     0 │
+└───┴───────────────┴────────────────────────┴────────┴───────┴───────┘
+Trainable params: 28.5 K
+Non-trainable params: 0
+Total params: 28.5 K
+Total estimated model params size (MB): 0
+Modules in train mode: 9
+Modules in eval mode: 1
+Total FLOPs: 0
+[VAL] C-Index: 0.4903 | AUC@5y: 0.5012 | IBS: 0.1573
+[VAL] C-Index: 0.4824 | AUC@5y: 0.4568 | IBS: 0.1475
+[VAL] C-Index: 0.4857 | AUC@5y: 0.4426 | IBS: 0.1465
+[VAL] C-Index: 0.4828 | AUC@5y: 0.4447 | IBS: 0.1457
+[VAL] C-Index: 0.4861 | AUC@5y: 0.4528 | IBS: 0.1448
+[VAL] C-Index: 0.4849 | AUC@5y: 0.4514 | IBS: 0.1440
+[VAL] C-Index: 0.4853 | AUC@5y: 0.4575 | IBS: 0.1433
+[VAL] C-Index: 0.4828 | AUC@5y: 0.4710 | IBS: 0.1426
+[VAL] C-Index: 0.4803 | AUC@5y: 0.4811 | IBS: 0.1420
+[VAL] C-Index: 0.4626 | AUC@5y: 0.4872 | IBS: 0.1420
+[VAL] C-Index: 0.4460 | AUC@5y: 0.4730 | IBS: 0.1427
+[VAL] C-Index: 0.4233 | AUC@5y: 0.4568 | IBS: 0.1441
+[VAL] C-Index: 0.3844 | AUC@5y: 0.4534 | IBS: 0.1474
+[VAL] C-Index: 0.3740 | AUC@5y: 0.4440 | IBS: 0.1542
+[VAL] C-Index: 0.3769 | AUC@5y: 0.4399 | IBS: 0.1599
+[VAL] C-Index: 0.3707 | AUC@5y: 0.4339 | IBS: 0.1637
+[VAL] C-Index: 0.3823 | AUC@5y: 0.4251 | IBS: 0.1646
+[VAL] C-Index: 0.3777 | AUC@5y: 0.3934 | IBS: 0.1649
+[VAL] C-Index: 0.3798 | AUC@5y: 0.3961 | IBS: 0.1641
+[VAL] C-Index: 0.3707 | AUC@5y: 0.3981 | IBS: 0.1631
+[VAL] C-Index: 0.3806 | AUC@5y: 0.4359 | IBS: 0.1620
+[VAL] C-Index: 0.3868 | AUC@5y: 0.4372 | IBS: 0.1609
+[VAL] C-Index: 0.3831 | AUC@5y: 0.4352 | IBS: 0.1604
+[VAL] C-Index: 0.3823 | AUC@5y: 0.4413 | IBS: 0.1598
+[VAL] C-Index: 0.3877 | AUC@5y: 0.4480 | IBS: 0.1598
+Epoch 23/99 ━━━━━━━━━━━━━━━━━━ 6/6 0:00:03 • 0:00:00 2.01it/s v_num: sxuz
+                                                              train_loss_step:
+                                                              0.498 val_loss:
+                                                              300.970
+                                                              val_cindex: 0.388
+                                                              val_auc: 0.448
+                                                              val_brier_score:
+                                                              0.160
+                                                              train_loss_epoch:
+                                                              0.529
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_luna_preclinical_tabular-epoch=08-val_loss=0.67.ckpt
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_luna_preclinical_tabular-epoch=08-val_loss=0.67.ckpt
+[TEST] C-Index: 0.4799 | AUC@5y: 0.4785 | IBS: 0.1602
+[SAVED] 66 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/test_weibull_parameters_fold_2.csv
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│         test_auc          │    0.4784688949584961     │
+│     test_brier_score      │    0.1601513922214508     │
+│        test_cindex        │    0.4799015522003174     │
+│         test_loss         │    0.6470464468002319     │
+└───────────────────────────┴───────────────────────────┘
+Testing ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3/3 0:00:00 • 0:00:00 17.96it/s
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_luna_preclinical_tabular-epoch=08-val_loss=0.67.ckpt
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_luna_preclinical_tabular-epoch=08-val_loss=0.67.ckpt
+[VAL] C-Index: 0.4626 | AUC@5y: 0.4872 | IBS: 0.1420
+[SAVED VAL] 89 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/val_weibull_parameters_fold_2.csv
+Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3/3 0:00:00 • 0:00:00 10.76it/s

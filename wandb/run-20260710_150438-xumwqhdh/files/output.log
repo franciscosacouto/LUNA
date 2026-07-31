@@ -1,0 +1,62 @@
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:881: Checkpoint directory /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01 exists and is not empty.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+┏━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name          ┃ Type                   ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ fusion_module │ MultiModalFusionModule │  361 M │ train │     0 │
+│ 1 │ survival_head │ Sequential             │  283 K │ train │     0 │
+└───┴───────────────┴────────────────────────┴────────┴───────┴───────┘
+Trainable params: 361 M
+Non-trainable params: 0
+Total params: 361 M
+Total estimated model params size (MB): 1.4 K
+Modules in train mode: 541
+Modules in eval mode: 0
+Total FLOPs: 0
+[VAL] C-Index: 0.5824 | AUC@5y: 0.4286 | IBS: 0.1533
+[VAL] C-Index: 0.5304 | AUC@5y: 0.4930 | IBS: 0.1423
+[VAL] C-Index: 0.5657 | AUC@5y: 0.5945 | IBS: 0.1456
+[VAL] C-Index: 0.5649 | AUC@5y: 0.6000 | IBS: 0.1576
+[VAL] C-Index: 0.5782 | AUC@5y: 0.6297 | IBS: 0.1748
+[VAL] C-Index: 0.5603 | AUC@5y: 0.6383 | IBS: 0.1945
+[VAL] C-Index: 0.5499 | AUC@5y: 0.5992 | IBS: 0.1803
+[VAL] C-Index: 0.5466 | AUC@5y: 0.5992 | IBS: 0.2218
+[VAL] C-Index: 0.5749 | AUC@5y: 0.6359 | IBS: 0.1923
+[VAL] C-Index: 0.5707 | AUC@5y: 0.6359 | IBS: 0.1875
+[VAL] C-Index: 0.5903 | AUC@5y: 0.6570 | IBS: 0.1731
+[VAL] C-Index: 0.6173 | AUC@5y: 0.6695 | IBS: 0.1735
+[VAL] C-Index: 0.5982 | AUC@5y: 0.6664 | IBS: 0.2010
+[VAL] C-Index: 0.5819 | AUC@5y: 0.6367 | IBS: 0.1983
+[VAL] C-Index: 0.5778 | AUC@5y: 0.6367 | IBS: 0.1958
+[VAL] C-Index: 0.5857 | AUC@5y: 0.6508 | IBS: 0.1941
+[VAL] C-Index: 0.6023 | AUC@5y: 0.6609 | IBS: 0.1997
+Epoch 15/99 ━━━━━━━━━━━━━━━━━ 14/14 0:01:07 • 0:00:00 0.21it/s v_num: qhdh
+                                                               train_loss_step:
+                                                               -0.099 val_loss:
+                                                               4.553 val_cindex:
+                                                               0.602 val_auc:
+                                                               0.661
+                                                               val_brier_score:
+                                                               0.200
+                                                               train_loss_epoch:
+                                                               0.459
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_lung_masked-epoch=00-val_loss=0.57.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_lung_masked-epoch=00-val_loss=0.57.ckpt
+[TEST] C-Index: 0.7040 | AUC@5y: 0.5742 | IBS: 0.1346
+[SAVED] 66 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/test_weibull_parameters_fold_2.csv
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│         test_auc          │     0.574212908744812     │
+│     test_brier_score      │    0.1345803141593933     │
+│        test_cindex        │    0.7040395736694336     │
+│         test_loss         │    0.5165714025497437     │
+└───────────────────────────┴───────────────────────────┘
+Testing ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5/5 0:00:04 • 0:00:00 1.12it/s
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_lung_masked-epoch=00-val_loss=0.57.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_lung_masked-epoch=00-val_loss=0.57.ckpt
+[VAL] C-Index: 0.5304 | AUC@5y: 0.4930 | IBS: 0.1423
+[SAVED VAL] 89 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/val_weibull_parameters_fold_2.csv
+Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6/6 0:00:06 • 0:00:00 0.90it/s

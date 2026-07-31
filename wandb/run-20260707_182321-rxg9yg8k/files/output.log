@@ -1,0 +1,65 @@
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:881: Checkpoint directory /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01 exists and is not empty.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+┏━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name          ┃ Type                   ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ fusion_module │ MultiModalFusionModule │  360 M │ train │     0 │
+│ 1 │ survival_head │ Sequential             │  283 K │ train │     0 │
+└───┴───────────────┴────────────────────────┴────────┴───────┴───────┘
+Trainable params: 360 M
+Non-trainable params: 0
+Total params: 360 M
+Total estimated model params size (MB): 1.4 K
+Modules in train mode: 537
+Modules in eval mode: 0
+Total FLOPs: 0
+[VAL] C-Index: 0.4195 | AUC@5y: 0.4026 | IBS: 0.1697
+[VAL] C-Index: 0.5374 | AUC@5y: 0.5492 | IBS: 0.1428
+[VAL] C-Index: 0.5695 | AUC@5y: 0.5273 | IBS: 0.1411
+[VAL] C-Index: 0.5645 | AUC@5y: 0.5813 | IBS: 0.1408
+[VAL] C-Index: 0.5674 | AUC@5y: 0.6313 | IBS: 0.1441
+[VAL] C-Index: 0.5740 | AUC@5y: 0.6469 | IBS: 0.1523
+[VAL] C-Index: 0.5616 | AUC@5y: 0.6398 | IBS: 0.1722
+[VAL] C-Index: 0.5691 | AUC@5y: 0.6578 | IBS: 0.1629
+[VAL] C-Index: 0.5836 | AUC@5y: 0.6828 | IBS: 0.2083
+[VAL] C-Index: 0.5990 | AUC@5y: 0.7047 | IBS: 0.1784
+[VAL] C-Index: 0.5886 | AUC@5y: 0.6977 | IBS: 0.1583
+[VAL] C-Index: 0.6032 | AUC@5y: 0.7141 | IBS: 0.1909
+[VAL] C-Index: 0.6194 | AUC@5y: 0.7203 | IBS: 0.2138
+[VAL] C-Index: 0.6219 | AUC@5y: 0.7070 | IBS: 0.2139
+[VAL] C-Index: 0.6136 | AUC@5y: 0.7000 | IBS: 0.2052
+[VAL] C-Index: 0.6198 | AUC@5y: 0.6969 | IBS: 0.1869
+[VAL] C-Index: 0.6165 | AUC@5y: 0.6992 | IBS: 0.1746
+[VAL] C-Index: 0.6140 | AUC@5y: 0.7070 | IBS: 0.1767
+[VAL] C-Index: 0.6073 | AUC@5y: 0.7031 | IBS: 0.1846
+[VAL] C-Index: 0.6119 | AUC@5y: 0.6961 | IBS: 0.1929
+Epoch 18/99 ━━━━━━━━━━━━━━━━━━ 6/6 0:00:34 • 0:00:00 0.17it/s v_num: yg8k
+                                                              train_loss_step:
+                                                              -0.369 val_loss:
+                                                              1.747 val_cindex:
+                                                              0.612 val_auc:
+                                                              0.696
+                                                              val_brier_score:
+                                                              0.193
+                                                              train_loss_epoch:
+                                                              -0.165
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_luna_chest_image_tabular-epoch=03-val_loss=0.54.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_luna_chest_image_tabular-epoch=03-val_loss=0.54.ckpt
+[TEST] C-Index: 0.6298 | AUC@5y: 0.6387 | IBS: 0.1403
+[SAVED] 66 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/test_weibull_parameters_fold_2.csv
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│         test_auc          │    0.6386805772781372     │
+│     test_brier_score      │    0.1402566283941269     │
+│        test_cindex        │    0.6298433542251587     │
+│         test_loss         │    0.4975963830947876     │
+└───────────────────────────┴───────────────────────────┘
+Testing ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3/3 0:00:03 • 0:00:00 1.20it/s
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_luna_chest_image_tabular-epoch=03-val_loss=0.54.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_01/best_luna_chest_image_tabular-epoch=03-val_loss=0.54.ckpt
+[VAL] C-Index: 0.5674 | AUC@5y: 0.6313 | IBS: 0.1441
+[SAVED VAL] 89 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/val_weibull_parameters_fold_2.csv
+Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3/3 0:00:04 • 0:00:00 0.73it/s

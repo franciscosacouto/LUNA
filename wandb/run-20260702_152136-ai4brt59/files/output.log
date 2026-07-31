@@ -1,0 +1,123 @@
+┏━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name          ┃ Type                   ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ fusion_module │ MultiModalFusionModule │      0 │ eval  │     0 │
+│ 1 │ survival_head │ Sequential             │ 28.5 K │ train │     0 │
+└───┴───────────────┴────────────────────────┴────────┴───────┴───────┘
+Trainable params: 28.5 K
+Non-trainable params: 0
+Total params: 28.5 K
+Total estimated model params size (MB): 0
+Modules in train mode: 9
+Modules in eval mode: 1
+Total FLOPs: 0
+[VAL] C-Index: 0.5246 | AUC@5y: 0.4723 | IBS: 0.1511
+[VAL] C-Index: 0.5489 | AUC@5y: 0.5477 | IBS: 0.1460
+[VAL] C-Index: 0.5525 | AUC@5y: 0.5777 | IBS: 0.1443
+[VAL] C-Index: 0.5643 | AUC@5y: 0.5931 | IBS: 0.1431
+[VAL] C-Index: 0.5612 | AUC@5y: 0.6038 | IBS: 0.1418
+[VAL] C-Index: 0.5576 | AUC@5y: 0.5938 | IBS: 0.1409
+[VAL] C-Index: 0.5540 | AUC@5y: 0.5885 | IBS: 0.1403
+[VAL] C-Index: 0.5509 | AUC@5y: 0.5815 | IBS: 0.1394
+[VAL] C-Index: 0.5335 | AUC@5y: 0.5708 | IBS: 0.1391
+[VAL] C-Index: 0.5202 | AUC@5y: 0.5677 | IBS: 0.1389
+[VAL] C-Index: 0.5566 | AUC@5y: 0.5654 | IBS: 0.1373
+[VAL] C-Index: 0.5417 | AUC@5y: 0.5615 | IBS: 0.1368
+[VAL] C-Index: 0.5433 | AUC@5y: 0.5723 | IBS: 0.1361
+[VAL] C-Index: 0.5499 | AUC@5y: 0.5623 | IBS: 0.1359
+[VAL] C-Index: 0.5412 | AUC@5y: 0.5762 | IBS: 0.1356
+[VAL] C-Index: 0.5269 | AUC@5y: 0.5538 | IBS: 0.1362
+[VAL] C-Index: 0.5279 | AUC@5y: 0.5600 | IBS: 0.1358
+[VAL] C-Index: 0.5120 | AUC@5y: 0.5638 | IBS: 0.1362
+[VAL] C-Index: 0.5233 | AUC@5y: 0.5731 | IBS: 0.1361
+[VAL] C-Index: 0.5228 | AUC@5y: 0.5746 | IBS: 0.1359
+[VAL] C-Index: 0.5463 | AUC@5y: 0.5800 | IBS: 0.1351
+[VAL] C-Index: 0.5561 | AUC@5y: 0.6000 | IBS: 0.1342
+[VAL] C-Index: 0.5443 | AUC@5y: 0.6115 | IBS: 0.1343
+[VAL] C-Index: 0.5443 | AUC@5y: 0.6062 | IBS: 0.1343
+[VAL] C-Index: 0.5648 | AUC@5y: 0.5962 | IBS: 0.1345
+[VAL] C-Index: 0.5591 | AUC@5y: 0.6000 | IBS: 0.1344
+[VAL] C-Index: 0.5376 | AUC@5y: 0.5931 | IBS: 0.1345
+[VAL] C-Index: 0.5351 | AUC@5y: 0.6031 | IBS: 0.1347
+[VAL] C-Index: 0.5289 | AUC@5y: 0.5923 | IBS: 0.1358
+[VAL] C-Index: 0.5443 | AUC@5y: 0.6038 | IBS: 0.1334
+[VAL] C-Index: 0.5484 | AUC@5y: 0.6062 | IBS: 0.1345
+[VAL] C-Index: 0.5725 | AUC@5y: 0.6023 | IBS: 0.1331
+[VAL] C-Index: 0.5535 | AUC@5y: 0.6046 | IBS: 0.1334
+[VAL] C-Index: 0.5417 | AUC@5y: 0.5985 | IBS: 0.1354
+[VAL] C-Index: 0.5453 | AUC@5y: 0.5885 | IBS: 0.1371
+[VAL] C-Index: 0.5346 | AUC@5y: 0.6062 | IBS: 0.1353
+[VAL] C-Index: 0.5433 | AUC@5y: 0.5908 | IBS: 0.1365
+[VAL] C-Index: 0.5376 | AUC@5y: 0.6046 | IBS: 0.1342
+[VAL] C-Index: 0.5525 | AUC@5y: 0.5892 | IBS: 0.1362
+[VAL] C-Index: 0.5525 | AUC@5y: 0.5831 | IBS: 0.1396
+[VAL] C-Index: 0.5484 | AUC@5y: 0.6192 | IBS: 0.1353
+[VAL] C-Index: 0.5509 | AUC@5y: 0.6285 | IBS: 0.1344
+[VAL] C-Index: 0.5653 | AUC@5y: 0.6000 | IBS: 0.1351
+[VAL] C-Index: 0.5709 | AUC@5y: 0.6392 | IBS: 0.1319
+[VAL] C-Index: 0.5504 | AUC@5y: 0.6315 | IBS: 0.1327
+[VAL] C-Index: 0.5745 | AUC@5y: 0.6238 | IBS: 0.1320
+[VAL] C-Index: 0.5504 | AUC@5y: 0.6231 | IBS: 0.1334
+[VAL] C-Index: 0.5545 | AUC@5y: 0.6200 | IBS: 0.1350
+[VAL] C-Index: 0.5484 | AUC@5y: 0.6315 | IBS: 0.1333
+[VAL] C-Index: 0.5689 | AUC@5y: 0.6392 | IBS: 0.1314
+[VAL] C-Index: 0.5786 | AUC@5y: 0.6492 | IBS: 0.1312
+[VAL] C-Index: 0.5817 | AUC@5y: 0.6315 | IBS: 0.1318
+[VAL] C-Index: 0.5637 | AUC@5y: 0.6308 | IBS: 0.1322
+[VAL] C-Index: 0.5561 | AUC@5y: 0.6315 | IBS: 0.1320
+[VAL] C-Index: 0.5550 | AUC@5y: 0.6300 | IBS: 0.1328
+[VAL] C-Index: 0.5673 | AUC@5y: 0.6338 | IBS: 0.1317
+[VAL] C-Index: 0.5771 | AUC@5y: 0.6308 | IBS: 0.1313
+[VAL] C-Index: 0.5817 | AUC@5y: 0.6346 | IBS: 0.1313
+[VAL] C-Index: 0.5597 | AUC@5y: 0.6269 | IBS: 0.1330
+[VAL] C-Index: 0.5776 | AUC@5y: 0.6431 | IBS: 0.1314
+[VAL] C-Index: 0.5776 | AUC@5y: 0.6369 | IBS: 0.1320
+[VAL] C-Index: 0.5740 | AUC@5y: 0.6354 | IBS: 0.1311
+[VAL] C-Index: 0.5627 | AUC@5y: 0.6369 | IBS: 0.1316
+[VAL] C-Index: 0.5781 | AUC@5y: 0.6300 | IBS: 0.1314
+[VAL] C-Index: 0.5709 | AUC@5y: 0.6292 | IBS: 0.1317
+[VAL] C-Index: 0.5771 | AUC@5y: 0.6346 | IBS: 0.1308
+[VAL] C-Index: 0.5924 | AUC@5y: 0.6454 | IBS: 0.1299
+[VAL] C-Index: 0.5873 | AUC@5y: 0.6377 | IBS: 0.1306
+[VAL] C-Index: 0.5806 | AUC@5y: 0.6415 | IBS: 0.1303
+[VAL] C-Index: 0.5730 | AUC@5y: 0.6285 | IBS: 0.1308
+[VAL] C-Index: 0.5678 | AUC@5y: 0.6300 | IBS: 0.1309
+[VAL] C-Index: 0.5530 | AUC@5y: 0.6254 | IBS: 0.1324
+[VAL] C-Index: 0.5653 | AUC@5y: 0.6285 | IBS: 0.1318
+[VAL] C-Index: 0.5709 | AUC@5y: 0.6223 | IBS: 0.1319
+[VAL] C-Index: 0.5694 | AUC@5y: 0.6231 | IBS: 0.1316
+[VAL] C-Index: 0.5684 | AUC@5y: 0.6277 | IBS: 0.1317
+[VAL] C-Index: 0.5622 | AUC@5y: 0.6177 | IBS: 0.1324
+[VAL] C-Index: 0.5561 | AUC@5y: 0.6223 | IBS: 0.1322
+[VAL] C-Index: 0.5776 | AUC@5y: 0.6338 | IBS: 0.1305
+[VAL] C-Index: 0.5873 | AUC@5y: 0.6338 | IBS: 0.1303
+[VAL] C-Index: 0.5806 | AUC@5y: 0.6415 | IBS: 0.1305
+[VAL] C-Index: 0.5550 | AUC@5y: 0.6438 | IBS: 0.1319
+Epoch 80/99 ━━━━━━━━━━━━━━━━━━ 6/6 0:00:02 • 0:00:00 2.08it/s v_num: rt59
+                                                              train_loss_step:
+                                                              0.616 val_loss:
+                                                              0.593 val_cindex:
+                                                              0.555 val_auc:
+                                                              0.644
+                                                              val_brier_score:
+                                                              0.132
+                                                              train_loss_epoch:
+                                                              0.488
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_02/best_luna_preclinical_tabular-epoch=65-val_loss=0.58.ckpt
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_02/best_luna_preclinical_tabular-epoch=65-val_loss=0.58.ckpt
+[TEST] C-Index: 0.4274 | AUC@5y: 0.5670 | IBS: 0.1816
+[SAVED] 66 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/test_weibull_parameters_fold_3.csv
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│         test_auc          │    0.5669856667518616     │
+│     test_brier_score      │    0.1815866380929947     │
+│        test_cindex        │    0.42739951610565186    │
+│         test_loss         │        303031168.0        │
+└───────────────────────────┴───────────────────────────┘
+Testing ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3/3 0:00:00 • 0:00:00 18.70it/s
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_02/best_luna_preclinical_tabular-epoch=65-val_loss=0.58.ckpt
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_02/best_luna_preclinical_tabular-epoch=65-val_loss=0.58.ckpt
+[VAL] C-Index: 0.5924 | AUC@5y: 0.6454 | IBS: 0.1299
+[SAVED VAL] 89 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/val_weibull_parameters_fold_3.csv
+Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3/3 0:00:00 • 0:00:00 17.03it/s

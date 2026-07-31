@@ -1,0 +1,71 @@
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:881: Checkpoint directory /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00 exists and is not empty.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+┏━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name          ┃ Type                   ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ fusion_module │ MultiModalFusionModule │  361 M │ train │     0 │
+│ 1 │ survival_head │ Sequential             │  283 K │ train │     0 │
+└───┴───────────────┴────────────────────────┴────────┴───────┴───────┘
+Trainable params: 361 M
+Non-trainable params: 0
+Total params: 361 M
+Total estimated model params size (MB): 1.4 K
+Modules in train mode: 541
+Modules in eval mode: 0
+Total FLOPs: 0
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/torch/_dynamo/eval_frame.py:838: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.5 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/torch/utils/checkpoint.py:86: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/utilities/data.py:79: Trying to infer the `batch_size` from an ambiguous collection. The batch size we found is 16. To avoid any miscalculations, use `self.log(..., batch_size=batch_size)`.
+[VAL] C-Index: 0.4913 | AUC@5y: 0.5913 | IBS: 0.1779
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/utilities/data.py:79: Trying to infer the `batch_size` from an ambiguous collection. The batch size we found is 9. To avoid any miscalculations, use `self.log(..., batch_size=batch_size)`.
+[VAL] C-Index: 0.6645 | AUC@5y: 0.7171 | IBS: 0.1371
+[VAL] C-Index: 0.6677 | AUC@5y: 0.7171 | IBS: 0.1327
+[VAL] C-Index: 0.7013 | AUC@5y: 0.7285 | IBS: 0.1418
+[VAL] C-Index: 0.6754 | AUC@5y: 0.7106 | IBS: 0.1284
+[VAL] C-Index: 0.6718 | AUC@5y: 0.7512 | IBS: 0.1400
+[VAL] C-Index: 0.6745 | AUC@5y: 0.7081 | IBS: 0.1664
+[VAL] C-Index: 0.6823 | AUC@5y: 0.7325 | IBS: 0.1329
+[VAL] C-Index: 0.7113 | AUC@5y: 0.7309 | IBS: 0.1553
+[VAL] C-Index: 0.7099 | AUC@5y: 0.7569 | IBS: 0.1323
+[VAL] C-Index: 0.7122 | AUC@5y: 0.7602 | IBS: 0.1275
+[VAL] C-Index: 0.7177 | AUC@5y: 0.7537 | IBS: 0.1467
+[VAL] C-Index: 0.7095 | AUC@5y: 0.7520 | IBS: 0.1401
+[VAL] C-Index: 0.7222 | AUC@5y: 0.7472 | IBS: 0.1425
+[VAL] C-Index: 0.6954 | AUC@5y: 0.7024 | IBS: 0.1387
+[VAL] C-Index: 0.6818 | AUC@5y: 0.7366 | IBS: 0.1693
+[VAL] C-Index: 0.6773 | AUC@5y: 0.7163 | IBS: 0.1566
+[VAL] C-Index: 0.6800 | AUC@5y: 0.7089 | IBS: 0.1570
+[VAL] C-Index: 0.6863 | AUC@5y: 0.7138 | IBS: 0.1548
+Epoch 17/99 ━━━━━━━━━━━━━━━━━ 14/14 0:01:11 • 0:00:00 0.19it/s v_num: rnr6
+                                                               train_loss_step:
+                                                               -0.135 val_loss:
+                                                               0.828 val_cindex:
+                                                               0.686 val_auc:
+                                                               0.714
+                                                               val_brier_score:
+                                                               0.155
+                                                               train_loss_epoch:
+                                                               -0.088
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_lung_nodule_512-epoch=02-val_loss=0.49.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_lung_nodule_512-epoch=02-val_loss=0.49.ckpt
+/nas-ctm01/homes/fmferreira/.conda/envs/ctClip/lib/python3.9/site-packages/pytorch_lightning/utilities/data.py:79: Trying to infer the `batch_size` from an ambiguous collection. The batch size we found is 2. To avoid any miscalculations, use `self.log(..., batch_size=batch_size)`.
+[TEST] C-Index: 0.6958 | AUC@5y: 0.7556 | IBS: 0.1428
+[SAVED] 66 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/test_weibull_parameters_fold_1.csv
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│         test_auc          │     0.755622148513794     │
+│     test_brier_score      │    0.14280720055103302    │
+│        test_cindex        │    0.6957955360412598     │
+│         test_loss         │    0.46736758947372437    │
+└───────────────────────────┴───────────────────────────┘
+Testing ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5/5 0:00:04 • 0:00:00 1.11it/s
+Restoring states from the checkpoint path at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_lung_nodule_512-epoch=02-val_loss=0.49.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loaded model weights from the checkpoint at /nas-ctm01/homes/fmferreira/LUNA/checkpoints/fold_00/best_lung_nodule_512-epoch=02-val_loss=0.49.ckpt
+[VAL] C-Index: 0.7013 | AUC@5y: 0.7285 | IBS: 0.1418
+[SAVED VAL] 89 predictions → /nas-ctm01/homes/fmferreira/LUNA/results/Imaging/val_weibull_parameters_fold_1.csv
+Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6/6 0:00:06 • 0:00:00 0.92it/s
