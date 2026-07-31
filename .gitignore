@@ -11,3 +11,4 @@ output_file/
 results/
 SBatch/
 outputs/
+wandb/
